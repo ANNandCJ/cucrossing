@@ -1,82 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CU CROSSING | Be Seen. Crossing Safe.</title>
-    <style>
-        /* 核心黑金視覺風格 */
-        body {
-            background-color: #000000;
-            color: #FFFFFF;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            text-align: center;
-            margin: 0;
-            padding: 40px 20px;
-        }
-        .container { max-width: 600px; margin: auto; }
-        
-        /* 琥珀色標題 */
-        h1 { color: #FFCC00; font-size: 2.5em; letter-spacing: 2px; margin-bottom: 10px; }
-        p.slogan { color: #888; font-size: 1.1em; margin-bottom: 40px; }
-
-        /* 產品圖片展示區 */
-        .app-preview {
-            width: 280px;
-            border-radius: 40px;
-            border: 4px solid #1A1A1A;
-            box-shadow: 0 0 50px rgba(255, 204, 0, 0.2);
-            margin-bottom: 40px;
-        }
-
-        /* 下載按鈕樣式 */
-        .btn-group { margin-top: 20px; }
-        .download-btn {
-            display: inline-block;
-            background-color: #FFCC00;
-            color: #000000;
-            padding: 15px 35px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.1em;
-            transition: transform 0.2s;
-        }
-        .download-btn:hover { transform: scale(1.05); }
-
-        /* 底部頁腳與鏈接 */
-        .footer { margin-top: 80px; border-top: 1px solid #1A1A1A; padding-top: 20px; }
-        .footer a { color: #555; text-decoration: none; font-size: 0.9em; margin: 0 15px; }
-        .footer a:hover { color: #FFCC00; }
-        .contact { margin-top: 20px; color: #FFCC00; font-weight: bold; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CU CROSSING | Be seen. Be safe.</title>
+<meta name="description" content="CU CROSSING turns your phone into a pulsing safety light for crossing the street at night. Free, private, no data collected.">
+<meta name="theme-color" content="#0d0d10">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="CU CROSSING | Be seen. Be safe.">
+<meta property="og:description" content="CU CROSSING turns your phone into a pulsing safety light for crossing the street at night. Free, private, no data collected.">
+<meta property="og:image" content="https://cucrossing.com/icon-512.png">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
 <body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="icon-512.png" alt="">CU CROSSING</a>
+<nav class="links">
+<a class="hide-s" href="index.html#how"><span lang="en">How it works</span><span lang="fr">Comment ça marche</span></a>
+<a class="hide-s" href="partner.html"><span lang="en">Sponsors</span><span lang="fr">Commanditaires</span></a>
+<a class="hide-s" href="privacy.html"><span lang="en">Privacy</span><span lang="fr">Confidentialité</span></a>
+<button class="langbtn" onclick="toggleLang()" aria-label="Language"><span lang="en">Français</span><span lang="fr">English</span></button>
+</nav></div></header>
 
-    <div class="container">
-        <h1>CU CROSSING</h1>
-        <p class="slogan">Your Personal Safety Beacon for Night Crossing.</p>
-
-        <!-- 這裡放入你那張精美的 FLASH 按鈕圖示或手機截圖 -->
-        <img src="preview.jpg" alt="CU CROSSING App Preview" class="app-preview">
-
-        <div class="btn-group">
-            <a href="#" class="download-btn">Coming Soon to App Store</a>
-        </div>
-
-        <div class="footer">
-            <p style="color: #444;">© 2026 cucrossing.com | Canada</p>
-            <!-- 關聯隱私政策頁面 -->
-            <a href="privacy.html">Privacy Policy</a>
-            <div class="contact">info@cucrossing.com</div>
-        </div>
-    </div>
-<!-- 在 index.html 的底部或適當位置加入 -->
-<div style="margin-top: 20px;">
-    <a href="partner.html" style="color: #FFCC00; text-decoration: none; font-weight: bold;">
-        Become a Partner →
-    </a>
+<main>
+<section class="hero"><div class="wrap">
+<img class="app-icon" src="icon-512.png" alt="CU CROSSING app icon">
+<h1>CU CROSSING</h1>
+<p class="lead" style="font-size:clamp(19px,3vw,26px);color:var(--text);margin-bottom:12px"><em style="font-style:normal;color:var(--amber)"><span lang="en">Be seen. Be safe.</span><span lang="fr">Soyez vu. Soyez en sécurité.</span></em></p>
+<p class="lead"><span lang="en">Turn your phone into a bright, pulsing safety light when you cross the street at night, so drivers notice you sooner.</span><span lang="fr">Transformez votre téléphone en lumière de sécurité clignotante lorsque vous traversez la rue la nuit, pour que les conducteurs vous remarquent plus tôt.</span></p>
+<div class="badges">
+<span class="badge"><small><span lang="en">Coming soon</span><span lang="fr">Bientôt</span></small><b>Google Play</b></span>
+<span class="badge"><small><span lang="en">Coming soon</span><span lang="fr">Bientôt</span></small><b>App Store</b></span>
 </div>
+<div class="shots">
+<figure style="margin:0"><div class="phone"><img src="shot-idle.webp" alt="CU CROSSING main screen" width="585" height="1202"></div><figcaption class="cap"><span lang="en">Ready</span><span lang="fr">Prêt</span></figcaption></figure>
+<figure style="margin:0"><div class="phone b"><img src="shot-flash.webp" alt="CU CROSSING flashing" width="585" height="1202"></div><figcaption class="cap"><span lang="en">Flashing: screen and flashlight pulse together</span><span lang="fr">En marche : l’écran et la lampe clignotent ensemble</span></figcaption></figure>
+</div>
+</div></section>
 
-</body>
-</html>
+<section id="how" class="alt"><div class="wrap">
+<h2><span lang="en">How it works</span><span lang="fr">Comment ça marche</span></h2>
+<p class="sub"><span lang="en">One button. No sign-up. Nothing to set up.</span><span lang="fr">Un seul bouton. Aucune inscription. Rien à configurer.</span></p>
+<div class="grid">
+<div class="card"><div class="step">1</div><h3><span lang="en">Tap the flashlight button</span><span lang="fr">Touchez le bouton lampe</span></h3><p><span lang="en">Open the app at the curb and tap the button at the bottom of the screen.</span><span lang="fr">Ouvrez l’application au bord du trottoir et touchez le bouton au bas de l’écran.</span></p></div>
+<div class="card"><div class="step">2</div><h3><span lang="en">Screen and light pulse together</span><span lang="fr">L’écran et la lampe pulsent ensemble</span></h3><p><span lang="en">The lamp on screen breathes bright and dim, and your phone’s flashlight flashes in time with it.</span><span lang="fr">La lampe à l’écran s’illumine puis s’atténue, et la lampe de poche de votre téléphone clignote au même rythme.</span></p></div>
+<div class="card"><div class="step">3</div><h3><span lang="en">Cross with confidence</span><span lang="fr">Traversez en confiance</span></h3><p><span lang="en">Hold your phone where drivers can see it. Tap again to stop.</span><span lang="fr">Tenez votre téléphone là où les conducteurs peuvent le voir. Touchez de nouveau pour arrêter.</span></p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2><span lang="en">Simple, and private by design</span><span lang="fr">Simple et respectueux de la vie privée</span></h2>
+<p class="sub"><span lang="en">CU CROSSING does one thing, and does it without watching you.</span><span lang="fr">CU CROSSING fait une seule chose, sans vous surveiller.</span></p>
+<div class="grid">
+<div class="card"><h3><span lang="en">No data collected</span><span lang="fr">Aucune donnée collectée</span></h3><p><span lang="en">No accounts, no ads, no analytics, no location tracking.</span><span lang="fr">Aucun compte, aucune publicité, aucune analyse, aucun suivi de position.</span></p></div>
+<div class="card"><h3><span lang="en">Works offline</span><span lang="fr">Fonctionne hors ligne</span></h3><p><span lang="en">The safety light runs entirely on your phone. No signal needed.</span><span lang="fr">La lumière de sécurité fonctionne entièrement sur votre téléphone. Aucun signal requis.</span></p></div>
+<div class="card"><h3><span lang="en">English and Français</span><span lang="fr">Français et English</span></h3><p><span lang="en">Switch language any time from the menu.</span><span lang="fr">Changez de langue en tout temps depuis le menu.</span></p></div>
+<div class="card"><h3><span lang="en">Free to use</span><span lang="fr">Gratuit</span></h3><p><span lang="en">Supported by community sponsors who care about road safety.</span><span lang="fr">Soutenu par des commanditaires qui se soucient de la sécurité routière.</span></p></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap cta">
+<h2><span lang="en">Support safer streets</span><span lang="fr">Pour des rues plus sûres</span></h2>
+<p class="sub"><span lang="en">Sponsor CU CROSSING and show every user that your organization cares about pedestrian safety.</span><span lang="fr">Devenez commanditaire de CU CROSSING et montrez à chaque utilisateur que votre organisation se soucie de la sécurité des piétons.</span></p>
+<a class="btn" href="partner.html"><span lang="en">Become a sponsor</span><span lang="fr">Devenir commanditaire</span></a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="fr">Politique de confidentialité</span></a><a href="partner.html"><span lang="en">Become a sponsor</span><span lang="fr">Devenir commanditaire</span></a><a href="mailto:info@cucrossing.com">info@cucrossing.com</a></div>
+<div>© 2026 cucrossing.com · Canada</div>
+</div></footer>
+</body></html>
