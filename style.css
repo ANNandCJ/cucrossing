@@ -38,7 +38,7 @@ h1 em{font-style:normal;color:var(--amber)}
 section{padding:64px 0}
 section.alt{background:#111115;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 h2{font-size:clamp(26px,4vw,36px);margin:0 0 10px;text-align:center}
-.sub{text-align:center;color:var(--dim);max-width:640px;margin:0 auto 40px}
+.sub{text-align:center;color:var(--dim);max-width:760px;margin:0 auto 40px;text-wrap:balance}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
 .card h3{margin:0 0 8px;font-size:18px;color:var(--amber)}
@@ -63,6 +63,8 @@ footer a{color:var(--dim);text-decoration:none;margin-right:18px}
 footer a:hover{color:var(--amber)}
 @media(max-width:640px){nav.links a.hide-s{display:none}.phone.b{margin-top:0}.hero{padding-top:48px}}
 
-.hero-img{margin:52px auto 0;max-width:980px;border-radius:26px;overflow:hidden;border:1px solid #2a2a32;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 100px rgba(255,180,0,.14)}
+.hero-img{margin:44px auto 0;max-width:720px;border-radius:26px;overflow:hidden;border:1px solid #2a2a32;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 100px rgba(255,180,0,.14)}
 .hero-img img{display:block;width:100%;height:auto}
 @media(max-width:640px){.hero-img{margin-top:36px;border-radius:18px}.hero-img img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}}
+
+@media(min-width:700px){.sub.nw{white-space:nowrap;max-width:none}}
