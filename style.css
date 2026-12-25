@@ -62,3 +62,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 footer a{color:var(--dim);text-decoration:none;margin-right:18px}
 footer a:hover{color:var(--amber)}
 @media(max-width:640px){nav.links a.hide-s{display:none}.phone.b{margin-top:0}.hero{padding-top:48px}}
+
+.hero-img{margin:52px auto 0;max-width:980px;border-radius:26px;overflow:hidden;border:1px solid #2a2a32;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 100px rgba(255,180,0,.14)}
+.hero-img img{display:block;width:100%;height:auto}
+@media(max-width:640px){.hero-img{margin-top:36px;border-radius:18px}.hero-img img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}}
