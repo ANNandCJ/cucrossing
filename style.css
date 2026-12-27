@@ -68,3 +68,5 @@ footer a:hover{color:var(--amber)}
 @media(max-width:640px){.hero-img{margin-top:36px;border-radius:18px}.hero-img img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}}
 
 @media(min-width:700px){.sub.nw{white-space:nowrap;max-width:none}}
+
+.stripe{color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(to bottom,#fff 0,#fff 0.60em,#1F3B6E 0.60em,#1F3B6E 0.65em,#fff 0.65em,#fff 0.73em,#1F3B6E 0.73em,#1F3B6E 0.78em,#fff 0.78em)}
